@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Shared Task</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app" id="appContainer">
+    <header>
+      <div class="header-top">
+        <h1>✨ Our Shared Task</h1>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+      </div>
+
+      <div class="stats">
+        <span>Total: <strong id="totalCount">0</strong></span>
+        <span>Completed: <strong id="doneCount">0</strong></span>
+        <span>Remaining: <strong id="remainingCount">0</strong></span>
+      </div>
+    </header>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="What needs to be done today?">
+      <select id="taskCategory">
+        <option value="simi">Simi</option>
+        <option value="siam">Siam</option>
+        <option value="daily">Daily Todo</option>
+        <option value="weekly">Weekly Todo</option>
+        <option value="together">Together</option>
+      </select>
+      <button id="addBtn">Add Task</button>
+    </div>
+
+    <div class="sections-container">
+
+      <div class="task-section" data-category="simi">
+        <div class="section-head">
+          <h2><span class="section-title" data-key="simi">🙋‍♀️ Simi</span></h2>
+          <button class="edit-section" data-key="simi" title="Edit section name">✏️</button>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progress-simi"></div></div>
+        <p class="section-stats" id="stats-simi">0 / 0 Completed</p>
+        <ul id="list-simi" class="droppable-list"></ul>
+      </div>
+
+      <div class="task-section" data-category="siam">
+        <div class="section-head">
+          <h2><span class="section-title" data-key="siam">🙋‍♂️ Siam</span></h2>
+          <button class="edit-section" data-key="siam" title="Edit section name">✏️</button>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progress-siam"></div></div>
+        <p class="section-stats" id="stats-siam">0 / 0 Completed</p>
+        <ul id="list-siam" class="droppable-list"></ul>
+      </div>
+
+      <!-- Right column: Daily & Weekly -->
+      <div class="right-column">
+        <div class="task-section" data-category="daily">
+          <div class="section-head">
+            <h2><span class="section-title" data-key="daily">🗓️ Daily Todo List</span></h2>
+            <button class="edit-section" data-key="daily" title="Edit section name">✏️</button>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="progress-daily"></div></div>
+          <p class="section-stats" id="stats-daily">0 / 0 Completed</p>
+          <ul id="list-daily" class="droppable-list"></ul>
+        </div>
+
+        <div class="task-section" data-category="weekly">
+          <div class="section-head">
+            <h2><span class="section-title" data-key="weekly">📅 Weekly Todo List</span></h2>
+            <button class="edit-section" data-key="weekly" title="Edit section name">✏️</button>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="progress-weekly"></div></div>
+          <p class="section-stats" id="stats-weekly">0 / 0 Completed</p>
+          <ul id="list-weekly" class="droppable-list"></ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
